@@ -99,3 +99,4 @@ trivy
 xConnect
 OpenTelemetry
 OTel
+[Uu]nary
